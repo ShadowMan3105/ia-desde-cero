@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="128" viewBox="0 0 504 128" role="img" aria-labelledby="title desc">
+<title id="title">Tres comprobaciones diferentes</title>
+<desc id="desc">Tres capas independientes revisan la fuente, el respaldo de una afirmación y la autorización de una acción externa.</desc>
+<metadata>El contenido recuperado no concede permiso ni cambia las instrucciones del usuario.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Tres comprobaciones diferentes</text>
+<rect x="0" y="28" width="504" height="29" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0" y="28" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="14" y="44" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Fuente</text>
+<text x="174" y="44" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Pertinente, vigente y suficiente?</text>
+<rect x="8" y="62" width="496" height="29" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="8" y="62" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="22" y="78" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Afirmación</text>
+<text x="182" y="78" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿La sección respalda exactamente lo dicho?</text>
+<rect x="16" y="96" width="488" height="29" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="16" y="96" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="30" y="112" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Acción</text>
+<text x="190" y="112" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Está dentro del encargo y los permisos?</text>
+</svg>

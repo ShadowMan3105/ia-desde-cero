@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="102.4" viewBox="0 0 504 102.4" role="img" aria-labelledby="title desc">
+<title id="title">Una petición entre aplicaciones</title>
+<desc id="desc">Una aplicación solicita información según el acuerdo de una API; el servicio comprueba acceso y devuelve una respuesta.</desc>
+<metadata>Consultar y modificar son operaciones distintas. Todo el servicio es ficticio.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Una petición entre aplicaciones</text>
+<rect x="0.0" y="28" width="116.25" height="71.4" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0.0" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Aplicación</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Pide información del</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">inventario.</text>
+<line x1="118.25" y1="63.7" x2="127.25" y2="63.7" stroke="#28666A" stroke-width="1"/>
+<polygon points="127.25,63.7 122.86208719054814,66.09712769302102 122.86208719054814,61.30287230697899" fill="#28666A" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="71.4" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.25" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">API</text>
+<text x="138.25" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Define operaciones,</text>
+<text x="138.25" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">formato y respuesta.</text>
+<line x1="247.5" y1="63.7" x2="256.5" y2="63.7" stroke="#28666A" stroke-width="1"/>
+<polygon points="256.5,63.7 252.11208719054812,66.09712769302102 252.11208719054812,61.30287230697899" fill="#28666A" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="71.4" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.5" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Servicio</text>
+<text x="267.5" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Comprueba acceso y</text>
+<text x="267.5" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">atiende la petición.</text>
+<line x1="376.75" y1="63.7" x2="385.75" y2="63.7" stroke="#28666A" stroke-width="1"/>
+<polygon points="385.75,63.7 381.36208719054815,66.09712769302102 381.36208719054815,61.30287230697899" fill="#28666A" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="71.4" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.75" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Respuesta</text>
+<text x="396.75" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Devuelve datos o</text>
+<text x="396.75" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">informa un error.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="152.1" viewBox="0 0 504 152.1" role="img" aria-labelledby="title desc">
+<title id="title">Funciones que pueden combinarse</title>
+<desc id="desc">Cinco funciones separadas: modelo, aplicación, base de datos, automatización y versiones.</desc>
+<metadata>Primero la necesidad; después la herramienta y sus permisos.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Funciones que pueden combinarse</text>
+<rect x="0.0" y="28" width="91.2" height="121.1" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="0.0" y="28" width="91.2" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Modelo</text>
+<text x="9.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Produce</text>
+<text x="9.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">resultados a</text>
+<text x="9.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">partir de lo que</text>
+<text x="9.0" y="121.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">recibe.</text>
+<rect x="103.2" y="28" width="91.2" height="121.1" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="103.2" y="28" width="91.2" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="112.2" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Aplicación</text>
+<text x="112.2" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Interfaz y</text>
+<text x="112.2" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">funciones con</text>
+<text x="112.2" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">las que</text>
+<text x="112.2" y="121.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">trabajas.</text>
+<rect x="206.4" y="28" width="91.2" height="121.1" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="206.4" y="28" width="91.2" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="215.4" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Base de</text>
+<text x="215.4" y="56.8" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">datos</text>
+<text x="215.4" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Organiza</text>
+<text x="215.4" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">registros para</text>
+<text x="215.4" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">consultar y</text>
+<text x="215.4" y="121.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">actualizar.</text>
+<rect x="309.6" y="28" width="91.2" height="121.1" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="309.6" y="28" width="91.2" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="318.6" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Automatizaci</text>
+<text x="318.6" y="56.8" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">ón</text>
+<text x="318.6" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Ejecuta pasos</text>
+<text x="318.6" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">definidos ante</text>
+<text x="318.6" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">un inicio.</text>
+<rect x="412.8" y="28" width="91.2" height="121.1" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="412.8" y="28" width="91.2" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="421.8" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Versiones</text>
+<text x="421.8" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Registra y</text>
+<text x="421.8" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">permite</text>
+<text x="421.8" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">comparar</text>
+<text x="421.8" y="121.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">cambios de</text>
+<text x="421.8" y="133.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">archivos.</text>
+</svg>

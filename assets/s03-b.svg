@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="127.0" viewBox="0 0 504 127.0" role="img" aria-labelledby="title desc">
+<title id="title">Piezas y contexto disponible</title>
+<desc id="desc">Comparación conceptual entre palabra, token, contexto y capacidad finita sin conteos universales.</desc>
+<metadata>Esquema conceptual. No representa la división exacta de una frase.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Piezas y contexto disponible</text>
+<rect x="0.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="0.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Palabra</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Unidad del lenguaje;</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">no equivale siempre</text>
+<text x="9.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">a un token.</text>
+<rect x="129.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="129.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Token</text>
+<text x="138.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Unidad de</text>
+<text x="138.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">procesamiento:</text>
+<text x="138.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">palabra, fragmento o</text>
+<text x="138.0" y="108.7" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">signo.</text>
+<rect x="258.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="258.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Contexto</text>
+<text x="267.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Información</text>
+<text x="267.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">disponible para una</text>
+<text x="267.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">respuesta concreta.</text>
+<rect x="387.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="387.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Capacidad finita</text>
+<text x="396.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Depende del</text>
+<text x="396.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">sistema; no hay una</text>
+<text x="396.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">cifra universal.</text>
+</svg>

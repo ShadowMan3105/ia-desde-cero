@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="114.7" viewBox="0 0 504 114.7" role="img" aria-labelledby="title desc">
+<title id="title">Un flujo sin acciones externas</title>
+<desc id="desc">El flujo empieza manualmente, recibe datos ficticios, aplica una regla y termina en revisión y salida simulada.</desc>
+<metadata>Un nodo representa un paso. Este ejercicio no activa ni conecta servicios.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Un flujo sin acciones externas</text>
+<rect x="0.0" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0.0" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Inicio manual</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Una persona</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">comienza la prueba</text>
+<text x="9.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">en papel.</text>
+<line x1="118.25" y1="69.85" x2="127.25" y2="69.85" stroke="#28666A" stroke-width="1"/>
+<polygon points="127.25,69.85 122.86208719054814,72.24712769302101 122.86208719054814,67.45287230697897" fill="#28666A" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.25" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Datos y regla</text>
+<text x="138.25" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Leer solicitud y</text>
+<text x="138.25" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">comprobar cantidad.</text>
+<line x1="247.5" y1="69.85" x2="256.5" y2="69.85" stroke="#28666A" stroke-width="1"/>
+<polygon points="256.5,69.85 252.11208719054812,72.24712769302101 252.11208719054812,67.45287230697897" fill="#28666A" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.5" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Revisión</text>
+<text x="267.5" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Examinar la</text>
+<text x="267.5" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">propuesta</text>
+<text x="267.5" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">preparada.</text>
+<line x1="376.75" y1="69.85" x2="385.75" y2="69.85" stroke="#28666A" stroke-width="1"/>
+<polygon points="385.75,69.85 381.36208719054815,72.24712769302101 381.36208719054815,67.45287230697897" fill="#28666A" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.75" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Salida simulada</text>
+<text x="396.75" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Registrar resultado;</text>
+<text x="396.75" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">sin compra ni envío.</text>
+</svg>

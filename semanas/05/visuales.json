@@ -1,0 +1,102 @@
+[
+  {
+    "id": "s05-b",
+    "tipo": "comparacion",
+    "titulo": "Tres tareas, una fuente",
+    "elementos": [
+      {
+        "titulo": "Redactar",
+        "texto": "Adaptar un mensaje para una persona y una necesidad."
+      },
+      {
+        "titulo": "Resumir",
+        "texto": "Reducir extensión sin perder condiciones esenciales."
+      },
+      {
+        "titulo": "Comparar",
+        "texto": "Localizar coincidencias y diferencias entre versiones."
+      },
+      {
+        "titulo": "Revisar",
+        "texto": "Volver a la fuente antes de utilizar el texto."
+      }
+    ],
+    "pie": "La tarea cambia; los hechos y las dudas deben conservarse.",
+    "alt": "Tres tareas distintas: redactar, resumir y comparar; todas requieren revisión contra la fuente."
+  },
+  {
+    "id": "s05-c",
+    "tipo": "flujo",
+    "titulo": "Del documento al borrador",
+    "elementos": [
+      {
+        "titulo": "Fuente",
+        "texto": "Identificar documento, versión y vigencia confirmada."
+      },
+      {
+        "titulo": "Hechos y dudas",
+        "texto": "Conservar lo sabido y marcar lo pendiente."
+      },
+      {
+        "titulo": "Forma",
+        "texto": "Elegir destinatario, tono y extensión."
+      },
+      {
+        "titulo": "Revisión",
+        "texto": "Comprobar cada afirmación; no enviar en clase."
+      }
+    ],
+    "pie": "Un número de versión no prueba por sí solo quién la autorizó.",
+    "alt": "Fuente, hechos y dudas, forma y revisión forman el recorrido para preparar un borrador."
+  },
+  {
+    "id": "s05-d",
+    "tipo": "tabla",
+    "titulo": "Taller de archivo: V1 y V2",
+    "elementos": [
+      {
+        "titulo": "Fecha",
+        "texto": "V1: 12 de mayo → V2: 14 de mayo."
+      },
+      {
+        "titulo": "Sala",
+        "texto": "V1: Azul → V2: Verde."
+      },
+      {
+        "titulo": "Inscripción",
+        "texto": "V1: hasta el 8 → V2: hasta el 10 de mayo."
+      },
+      {
+        "titulo": "Sin cambios",
+        "texto": "10:00; 40 minutos; gratuito; enlace pendiente."
+      }
+    ],
+    "pie": "Documento ficticio. Coordinación declara V2 vigente.",
+    "alt": "Comparación del taller: cambian fecha, sala y plazo de inscripción; horario, duración, gratuidad y enlace pendiente se mantienen."
+  },
+  {
+    "id": "s05-f",
+    "tipo": "decision",
+    "titulo": "Cuatro controles de revisión",
+    "elementos": [
+      {
+        "titulo": "Hechos",
+        "texto": "¿Cada dato tiene respaldo en la fuente vigente?"
+      },
+      {
+        "titulo": "Condiciones",
+        "texto": "¿Se conserva pendiente, opcional y cada área?"
+      },
+      {
+        "titulo": "Destinatario",
+        "texto": "¿Entiende qué necesita saber o hacer?"
+      },
+      {
+        "titulo": "Alcance",
+        "texto": "¿Es borrador o se afirma una acción sin evidencia?"
+      }
+    ],
+    "pie": "El estilo se mejora después de comprobar el significado.",
+    "alt": "Revisar hechos, condiciones, destinatario y alcance antes de utilizar un texto."
+  }
+]

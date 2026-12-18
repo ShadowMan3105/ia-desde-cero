@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="127.0" viewBox="0 0 504 127.0" role="img" aria-labelledby="title desc">
+<title id="title">Cuatro nombres, funciones diferentes</title>
+<desc id="desc">Tarjetas que relacionan Supabase con datos, n8n con flujos, Git con versiones y GitHub con colaboración.</desc>
+<metadata>Git no es GitHub. No necesitas instalar nada para esta clase.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Cuatro nombres, funciones diferentes</text>
+<rect x="0.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="0.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Supabase</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Plataforma con base</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">de datos PostgreSQL</text>
+<text x="9.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">y otros servicios.</text>
+<rect x="129.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="129.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">n8n</text>
+<text x="138.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Diseña</text>
+<text x="138.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">automatizaciones</text>
+<text x="138.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">mediante pasos</text>
+<text x="138.0" y="108.7" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">conectados.</text>
+<rect x="258.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="258.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Git</text>
+<text x="267.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Registra versiones y</text>
+<text x="267.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">cambios de archivos.</text>
+<rect x="387.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="387.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">GitHub</text>
+<text x="396.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Aloja repositorios y</text>
+<text x="396.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">facilita colaboración.</text>
+</svg>

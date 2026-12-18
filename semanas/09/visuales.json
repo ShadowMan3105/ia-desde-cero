@@ -1,0 +1,98 @@
+[
+  {
+    "id": "s09-b",
+    "tipo": "flujo",
+    "titulo": "Una petición entre aplicaciones",
+    "elementos": [
+      {
+        "titulo": "Aplicación",
+        "texto": "Pide información del inventario."
+      },
+      {
+        "titulo": "API",
+        "texto": "Define operaciones, formato y respuesta."
+      },
+      {
+        "titulo": "Servicio",
+        "texto": "Comprueba acceso y atiende la petición."
+      },
+      {
+        "titulo": "Respuesta",
+        "texto": "Devuelve datos o informa un error."
+      }
+    ],
+    "pie": "Consultar y modificar son operaciones distintas. Todo el servicio es ficticio.",
+    "alt": "Una aplicación solicita información según el acuerdo de una API; el servicio comprueba acceso y devuelve una respuesta."
+  },
+  {
+    "id": "s09-c",
+    "tipo": "flujo",
+    "titulo": "Seguir una consulta de lectura",
+    "elementos": [
+      {
+        "titulo": "Petición",
+        "texto": "Consultar existencias de CAR-01."
+      },
+      {
+        "titulo": "Destino",
+        "texto": "Almacén Aula: servicio ficticio."
+      },
+      {
+        "titulo": "Permiso",
+        "texto": "Sólo lectura; no modifica existencias."
+      },
+      {
+        "titulo": "Respuesta",
+        "texto": "Cantidad, unidad y actualización."
+      }
+    ],
+    "pie": "La tarjeta de permiso representa el caso; no incluye una clave ni acceso real.",
+    "alt": "Cuatro tarjetas permiten seguir qué se pide, a qué servicio, con qué permiso y qué contexto debe acompañar la respuesta."
+  },
+  {
+    "id": "s09-d",
+    "tipo": "pantalla",
+    "titulo": "Consulta CAR-01 · interfaz simulada",
+    "elementos": [
+      {
+        "titulo": "Petición",
+        "texto": "Consultar CAR-01; permiso de lectura."
+      },
+      {
+        "titulo": "Estado de respuesta",
+        "texto": "200: consulta atendida correctamente."
+      },
+      {
+        "titulo": "Datos recibidos",
+        "texto": "18 carpetas; actualización 12 de mayo, 09:45."
+      },
+      {
+        "titulo": "Resultado limitado",
+        "texto": "Consulta a las 10:00; ninguna reserva realizada."
+      }
+    ],
+    "pie": "Ejemplo ficticio: un estado satisfactorio de lectura no demuestra una reserva.",
+    "alt": "Pantalla simulada: consultar CAR-01 devuelve estado 200 y 18 carpetas actualizadas a las 09:45; no se reserva material."
+  },
+  {
+    "id": "s09-f",
+    "tipo": "comparacion",
+    "titulo": "Qué revisar ante un fallo",
+    "elementos": [
+      {
+        "titulo": "403 · rechazo",
+        "texto": "Revisar alcance autorizado y mensaje."
+      },
+      {
+        "titulo": "429 · límite",
+        "texto": "Respetar la espera indicada por el servicio."
+      },
+      {
+        "titulo": "Tiempo agotado",
+        "texto": "Resultado incierto: comprobar antes de repetir."
+      }
+    ],
+    "pie": "403 y 429 son estados HTTP. Un fallo de red puede no devolver código alguno.",
+    "alt": "Tres situaciones: acceso rechazado, límite de solicitudes y tiempo agotado; la última no establece por sí sola éxito ni fracaso."
+  }
+]

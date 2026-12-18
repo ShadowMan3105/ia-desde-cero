@@ -1,0 +1,102 @@
+[
+  {
+    "id": "s07-b",
+    "tipo": "capas",
+    "titulo": "Qué significa cada dato",
+    "elementos": [
+      {
+        "titulo": "Identificador",
+        "texto": "Distingue un pedido de otro: Q11, Q12, Q13."
+      },
+      {
+        "titulo": "Cantidad y unidad",
+        "texto": "Indica cuántas carpetas; no mezclar con cajas."
+      },
+      {
+        "titulo": "Estado",
+        "texto": "Entregado o pendiente: cambia qué debemos contar."
+      },
+      {
+        "titulo": "Coincidencia",
+        "texto": "Revisar y confirmar antes de excluir un registro."
+      }
+    ],
+    "pie": "Primero define qué representa una fila.",
+    "alt": "Cada pedido tiene identificador, cantidad en carpetas y estado; las coincidencias se revisan antes de excluir registros."
+  },
+  {
+    "id": "s07-c",
+    "tipo": "flujo",
+    "titulo": "De la pregunta a la comprobación",
+    "elementos": [
+      {
+        "titulo": "Datos",
+        "texto": "¿Qué filas y columna contienen cantidades?"
+      },
+      {
+        "titulo": "Condición",
+        "texto": "¿Todo, sin copia o entregado sin copia?"
+      },
+      {
+        "titulo": "Operación",
+        "texto": "Mostrar rango o celdas que se suman."
+      },
+      {
+        "titulo": "Prueba manual",
+        "texto": "Repetir la cuenta y comprobar la unidad."
+      }
+    ],
+    "pie": "Una fórmula válida puede responder una pregunta distinta.",
+    "alt": "Datos, condición, operación y prueba manual son cuatro pasos para comprobar un cálculo."
+  },
+  {
+    "id": "s07-d",
+    "tipo": "tabla",
+    "titulo": "SIMULACIÓN: Pedidos en carpetas",
+    "elementos": [
+      {
+        "titulo": "Fila 2 · Q11",
+        "texto": "Archivo · 3 carpetas · entregado."
+      },
+      {
+        "titulo": "Fila 3 · Q12",
+        "texto": "Recepción · 2 carpetas · pendiente."
+      },
+      {
+        "titulo": "Fila 4 · Q13",
+        "texto": "Archivo · 4 carpetas · entregado."
+      },
+      {
+        "titulo": "Fila 5 · Q13",
+        "texto": "Archivo · 4 carpetas · entregado. Copia confirmada de fila 4."
+      }
+    ],
+    "pie": "Columnas: A identificador; B área; C cantidad; D estado. Fila 1: encabezados.",
+    "alt": "Hoja simulada con Q11 de 3 entregadas, Q12 de 2 pendientes, Q13 de 4 entregadas y una copia confirmada de Q13."
+  },
+  {
+    "id": "s07-f",
+    "tipo": "comparacion",
+    "titulo": "Vista, cuenta y fuente",
+    "elementos": [
+      {
+        "titulo": "Filtrar",
+        "texto": "Mostrar unas filas y ocultar otras; no borrarlas."
+      },
+      {
+        "titulo": "Sumar",
+        "texto": "Comprobar las celdas que la operación incluye."
+      },
+      {
+        "titulo": "Revisar copias",
+        "texto": "Confirmar la duplicación antes de excluir del cálculo."
+      },
+      {
+        "titulo": "Conservar la fuente",
+        "texto": "Anotar reglas y motivos sin perder los datos originales."
+      }
+    ],
+    "pie": "Lo visible no demuestra qué celdas suma una fórmula.",
+    "alt": "Filtrar cambia la vista; sumar exige revisar celdas; excluir copias requiere confirmación; la fuente se conserva."
+  }
+]

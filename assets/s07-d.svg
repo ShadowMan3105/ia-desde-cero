@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="164.0" viewBox="0 0 504 164.0" role="img" aria-labelledby="title desc">
+<title id="title">SIMULACIÓN: Pedidos en carpetas</title>
+<desc id="desc">Hoja simulada con Q11 de 3 entregadas, Q12 de 2 pendientes, Q13 de 4 entregadas y una copia confirmada de Q13.</desc>
+<metadata>Columnas: A identificador; B área; C cantidad; D estado. Fila 1: encabezados.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">SIMULACIÓN: Pedidos en carpetas</text>
+<rect x="0" y="28" width="504" height="23" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="10" y="43.0" font-family="DejaVu Sans, sans-serif" font-size="8.4" font-weight="700" fill="#FFFFFF">ELEMENTO</text>
+<text x="174" y="43.0" font-family="DejaVu Sans, sans-serif" font-size="8.4" font-weight="700" fill="#FFFFFF">LECTURA DEL CASO</text>
+<rect x="0" y="51" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="51" x2="164" y2="78.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Fila 2 · Q11</text>
+<text x="174" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Archivo · 3 carpetas · entregado.</text>
+<rect x="0" y="78.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="78.5" x2="164" y2="106.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="92.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Fila 3 · Q12</text>
+<text x="174" y="92.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Recepción · 2 carpetas · pendiente.</text>
+<rect x="0" y="106.0" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="106.0" x2="164" y2="133.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Fila 4 · Q13</text>
+<text x="174" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Archivo · 4 carpetas · entregado.</text>
+<rect x="0" y="133.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="133.5" x2="164" y2="161.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="147.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Fila 5 · Q13</text>
+<text x="174" y="147.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Archivo · 4 carpetas · entregado. Copia confirmada de fila 4.</text>
+</svg>

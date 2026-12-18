@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="164.0" viewBox="0 0 504 164.0" role="img" aria-labelledby="title desc">
+<title id="title">Etiquetas · ejemplo guiado</title>
+<desc id="desc">Ejemplo resuelto de etiquetas: ocho disponibles y diez necesarias producen un faltante de dos; el trabajo termina en borrador.</desc>
+<metadata>Este ejemplo es distinto del proyecto: conserva fuente, unidad y autorización.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Etiquetas · ejemplo guiado</text>
+<rect x="0" y="28" width="504" height="23" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="10" y="43.0" font-family="DejaVu Sans, sans-serif" font-size="8.4" font-weight="700" fill="#FFFFFF">ELEMENTO</text>
+<text x="174" y="43.0" font-family="DejaVu Sans, sans-serif" font-size="8.4" font-weight="700" fill="#FFFFFF">LECTURA DEL CASO</text>
+<rect x="0" y="51" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="51" x2="164" y2="78.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">E1 · disponibles</text>
+<text x="174" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">8 etiquetas; lunes a las 10:00.</text>
+<rect x="0" y="78.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="78.5" x2="164" y2="106.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="92.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">E2 · necesarias</text>
+<text x="174" y="92.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">10 etiquetas según el plan vigente.</text>
+<rect x="0" y="106.0" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="106.0" x2="164" y2="133.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Comprobación</text>
+<text x="174" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">10 − 8 = 2 etiquetas faltantes.</text>
+<rect x="0" y="133.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="133.5" x2="164" y2="161.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="147.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Resultado</text>
+<text x="174" y="147.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Borrador para revisar; no se compra ni se envía.</text>
+</svg>

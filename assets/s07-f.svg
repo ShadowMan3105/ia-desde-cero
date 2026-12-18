@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="127.5" viewBox="0 0 504 127.5" role="img" aria-labelledby="title desc">
+<title id="title">Vista, cuenta y fuente</title>
+<desc id="desc">Filtrar cambia la vista; sumar exige revisar celdas; excluir copias requiere confirmación; la fuente se conserva.</desc>
+<metadata>Lo visible no demuestra qué celdas suma una fórmula.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Vista, cuenta y fuente</text>
+<rect x="0.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="0.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Filtrar</text>
+<text x="9.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Mostrar unas filas y</text>
+<text x="9.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">ocultar otras; no</text>
+<text x="9.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">borrarlas.</text>
+<rect x="129.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="129.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Sumar</text>
+<text x="138.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Comprobar las</text>
+<text x="138.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">celdas que la</text>
+<text x="138.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">operación incluye.</text>
+<rect x="258.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="258.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Revisar copias</text>
+<text x="267.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Confirmar la</text>
+<text x="267.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">duplicación antes de</text>
+<text x="267.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">excluir del cálculo.</text>
+<rect x="387.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="387.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Conservar la</text>
+<text x="396.0" y="56.8" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">fuente</text>
+<text x="396.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Anotar reglas y</text>
+<text x="396.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">motivos sin perder</text>
+<text x="396.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">los datos originales.</text>
+</svg>

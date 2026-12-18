@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="149.1" viewBox="0 0 504 149.1" role="img" aria-labelledby="title desc">
+<title id="title">Un ciclo para continuar estudiando</title>
+<desc id="desc">Ciclo de estudio con cuatro etapas: leer, intentar, comprobar y registrar el próximo paso.</desc>
+<metadata>El ciclo funciona también en papel y sin un conector.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Un ciclo para continuar estudiando</text>
+<rect x="0.0" y="28" width="116.25" height="102.1" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="58.125" cy="42" r="9" fill="#28666A"/>
+<text x="54.725" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">1</text>
+<text x="8.0" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Leer</text>
+<text x="8.0" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Identificar archivo,</text>
+<text x="8.0" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">versión y fragmento</text>
+<text x="8.0" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">disponible.</text>
+<line x1="118.25" y1="79.05" x2="127.25" y2="79.05" stroke="#28666A" stroke-width="1"/>
+<polygon points="127.25,79.05 122.86208719054814,81.44712769302102 122.86208719054814,76.65287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="102.1" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="187.375" cy="42" r="9" fill="#28666A"/>
+<text x="183.975" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">2</text>
+<text x="137.25" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Intentar</text>
+<text x="137.25" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Responder antes de</text>
+<text x="137.25" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">pedir una solución</text>
+<text x="137.25" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">completa.</text>
+<line x1="247.5" y1="79.05" x2="256.5" y2="79.05" stroke="#28666A" stroke-width="1"/>
+<polygon points="256.5,79.05 252.11208719054812,81.44712769302102 252.11208719054812,76.65287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="102.1" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="316.625" cy="42" r="9" fill="#28666A"/>
+<text x="313.225" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">3</text>
+<text x="266.5" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Comprobar</text>
+<text x="266.5" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Contrastar respuesta,</text>
+<text x="266.5" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">fuente y explicación.</text>
+<line x1="376.75" y1="79.05" x2="385.75" y2="79.05" stroke="#28666A" stroke-width="1"/>
+<polygon points="385.75,79.05 381.36208719054815,81.44712769302102 381.36208719054815,76.65287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="102.1" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="445.875" cy="42" r="9" fill="#28666A"/>
+<text x="442.475" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">4</text>
+<text x="395.75" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Registrar</text>
+<text x="395.75" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Guardar logro, duda</text>
+<text x="395.75" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">y próximo paso en un</text>
+<text x="395.75" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">lugar personal.</text>
+<line x1="445.875" y1="130.1" x2="445.875" y2="144.1" stroke="#28666A" stroke-width="1"/>
+<line x1="445.875" y1="144.1" x2="58.125" y2="144.1" stroke="#28666A" stroke-width="1"/>
+<line x1="58.125" y1="144.1" x2="58.125" y2="132.1" stroke="#28666A" stroke-width="1"/>
+<polygon points="58.125,132.1 60.52212769302101,136.48791280945187 55.72787230697899,136.48791280945187" fill="#28666A" stroke="#28666A"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="127.5" viewBox="0 0 504 127.5" role="img" aria-labelledby="title desc">
+<title id="title">Seis preguntas en cuatro estaciones</title>
+<desc id="desc">Ruta de cuatro estaciones que reúne fuente, fecha, período, unidad, operación y límites.</desc>
+<metadata>Fecha del informe y período de los datos pueden ser distintos.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Seis preguntas en cuatro estaciones</text>
+<rect x="0.0" y="28" width="116.25" height="96.5" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0.0" y="28" width="116.25" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Fuente + fecha</text>
+<text x="9.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿De dónde sale?</text>
+<text x="9.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Cuándo se elaboró</text>
+<text x="9.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">o actualizó?</text>
+<line x1="118.25" y1="76.25" x2="127.25" y2="76.25" stroke="#28666A" stroke-width="1"/>
+<polygon points="127.25,76.25 122.86208719054814,78.64712769302102 122.86208719054814,73.85287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="96.5" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.25" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Período</text>
+<text x="138.25" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Qué días, semana o</text>
+<text x="138.25" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">mes cubre?</text>
+<line x1="247.5" y1="76.25" x2="256.5" y2="76.25" stroke="#28666A" stroke-width="1"/>
+<polygon points="256.5,76.25 252.11208719054812,78.64712769302102 252.11208719054812,73.85287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="96.5" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.5" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Unidad +</text>
+<text x="267.5" y="56.8" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">operación</text>
+<text x="267.5" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Qué se mide?</text>
+<text x="267.5" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Cómo se obtiene el</text>
+<text x="267.5" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">resultado?</text>
+<line x1="376.75" y1="76.25" x2="385.75" y2="76.25" stroke="#28666A" stroke-width="1"/>
+<polygon points="385.75,76.25 381.36208719054815,78.64712769302102 381.36208719054815,73.85287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="96.5" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.75" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Límites</text>
+<text x="396.75" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Qué NO permite</text>
+<text x="396.75" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">concluir esta fuente?</text>
+</svg>

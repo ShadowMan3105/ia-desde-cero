@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="114.7" viewBox="0 0 504 114.7" role="img" aria-labelledby="title desc">
+<title id="title">De la pregunta a la comprobación</title>
+<desc id="desc">Datos, condición, operación y prueba manual son cuatro pasos para comprobar un cálculo.</desc>
+<metadata>Una fórmula válida puede responder una pregunta distinta.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">De la pregunta a la comprobación</text>
+<rect x="0.0" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0.0" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Datos</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Qué filas y columna</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">contienen</text>
+<text x="9.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">cantidades?</text>
+<line x1="118.25" y1="69.85" x2="127.25" y2="69.85" stroke="#28666A" stroke-width="1"/>
+<polygon points="127.25,69.85 122.86208719054814,72.24712769302101 122.86208719054814,67.45287230697897" fill="#28666A" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.25" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Condición</text>
+<text x="138.25" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿Todo, sin copia o</text>
+<text x="138.25" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">entregado sin copia?</text>
+<line x1="247.5" y1="69.85" x2="256.5" y2="69.85" stroke="#28666A" stroke-width="1"/>
+<polygon points="256.5,69.85 252.11208719054812,72.24712769302101 252.11208719054812,67.45287230697897" fill="#28666A" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.5" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Operación</text>
+<text x="267.5" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Mostrar rango o</text>
+<text x="267.5" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">celdas que se</text>
+<text x="267.5" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">suman.</text>
+<line x1="376.75" y1="69.85" x2="385.75" y2="69.85" stroke="#28666A" stroke-width="1"/>
+<polygon points="385.75,69.85 381.36208719054815,72.24712769302101 381.36208719054815,67.45287230697897" fill="#28666A" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="83.7" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.75" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Prueba manual</text>
+<text x="396.75" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Repetir la cuenta y</text>
+<text x="396.75" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">comprobar la</text>
+<text x="396.75" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">unidad.</text>
+</svg>

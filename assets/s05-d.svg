@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="164.0" viewBox="0 0 504 164.0" role="img" aria-labelledby="title desc">
+<title id="title">Taller de archivo: V1 y V2</title>
+<desc id="desc">Comparación del taller: cambian fecha, sala y plazo de inscripción; horario, duración, gratuidad y enlace pendiente se mantienen.</desc>
+<metadata>Documento ficticio. Coordinación declara V2 vigente.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Taller de archivo: V1 y V2</text>
+<rect x="0" y="28" width="504" height="23" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="10" y="43.0" font-family="DejaVu Sans, sans-serif" font-size="8.4" font-weight="700" fill="#FFFFFF">ELEMENTO</text>
+<text x="174" y="43.0" font-family="DejaVu Sans, sans-serif" font-size="8.4" font-weight="700" fill="#FFFFFF">LECTURA DEL CASO</text>
+<rect x="0" y="51" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="51" x2="164" y2="78.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Fecha</text>
+<text x="174" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">V1: 12 de mayo → V2: 14 de mayo.</text>
+<rect x="0" y="78.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="78.5" x2="164" y2="106.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="92.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Sala</text>
+<text x="174" y="92.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">V1: Azul → V2: Verde.</text>
+<rect x="0" y="106.0" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="106.0" x2="164" y2="133.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Inscripción</text>
+<text x="174" y="120.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">V1: hasta el 8 → V2: hasta el 10 de mayo.</text>
+<rect x="0" y="133.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="133.5" x2="164" y2="161.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="147.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Sin cambios</text>
+<text x="174" y="147.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">10:00; 40 minutos; gratuito; enlace pendiente.</text>
+</svg>

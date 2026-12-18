@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="161.3" viewBox="0 0 504 161.3" role="img" aria-labelledby="title desc">
+<title id="title">Verifica una afirmación cada vez</title>
+<desc id="desc">Ciclo de afirmación, fuente, comparación, cálculo y clasificación de la conclusión.</desc>
+<metadata>No comprobado no equivale a falso. Un dato ausente no es cero.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Verifica una afirmación cada vez</text>
+<rect x="0.0" y="28" width="90.4" height="114.3" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="45.2" cy="42" r="9" fill="#28666A"/>
+<text x="41.800000000000004" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">1</text>
+<text x="8.0" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Afirmación</text>
+<text x="8.0" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Separa</text>
+<text x="8.0" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">exactamente</text>
+<text x="8.0" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">qué quieres</text>
+<text x="8.0" y="120.1" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">comprobar.</text>
+<line x1="92.4" y1="85.15" x2="101.4" y2="85.15" stroke="#28666A" stroke-width="1"/>
+<polygon points="101.4,85.15 97.01208719054814,87.54712769302103 97.01208719054814,82.75287230697899" fill="#28666A" stroke="#28666A"/>
+<rect x="103.4" y="28" width="90.4" height="114.3" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="148.60000000000002" cy="42" r="9" fill="#28666A"/>
+<text x="145.20000000000002" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">2</text>
+<text x="111.4" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Dato y fuente</text>
+<text x="111.4" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Localiza el</text>
+<text x="111.4" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">respaldo o</text>
+<text x="111.4" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">anota que falta.</text>
+<line x1="195.8" y1="85.15" x2="204.8" y2="85.15" stroke="#28666A" stroke-width="1"/>
+<polygon points="204.8,85.15 200.41208719054814,87.54712769302103 200.41208719054814,82.75287230697899" fill="#28666A" stroke="#28666A"/>
+<rect x="206.8" y="28" width="90.4" height="114.3" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="252.0" cy="42" r="9" fill="#28666A"/>
+<text x="248.6" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">3</text>
+<text x="214.8" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Comparación</text>
+<text x="214.8" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Revisa</text>
+<text x="214.8" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">significado,</text>
+<text x="214.8" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">unidad y</text>
+<text x="214.8" y="120.1" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">período.</text>
+<line x1="299.20000000000005" y1="85.15" x2="308.20000000000005" y2="85.15" stroke="#28666A" stroke-width="1"/>
+<polygon points="308.20000000000005,85.15 303.8120871905482,87.54712769302103 303.8120871905482,82.75287230697899" fill="#28666A" stroke="#28666A"/>
+<rect x="310.20000000000005" y="28" width="90.4" height="114.3" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="355.40000000000003" cy="42" r="9" fill="#28666A"/>
+<text x="352.00000000000006" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">4</text>
+<text x="318.20000000000005" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Operación</text>
+<text x="318.20000000000005" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Recalcula si la</text>
+<text x="318.20000000000005" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">afirmación</text>
+<text x="318.20000000000005" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">incluye una</text>
+<text x="318.20000000000005" y="120.1" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">cifra.</text>
+<line x1="402.6" y1="85.15" x2="411.6" y2="85.15" stroke="#28666A" stroke-width="1"/>
+<polygon points="411.6,85.15 407.2120871905482,87.54712769302103 407.2120871905482,82.75287230697899" fill="#28666A" stroke="#28666A"/>
+<rect x="413.6" y="28" width="90.4" height="114.3" rx="5" fill="#F7F9F9" stroke="#28666A"/>
+<circle cx="458.8" cy="42" r="9" fill="#28666A"/>
+<text x="455.40000000000003" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="8.5" font-weight="700" fill="#FFFFFF">5</text>
+<text x="421.6" y="65.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="700" fill="#16242C">Conclusión</text>
+<text x="421.6" y="83.5" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">Respaldado,</text>
+<text x="421.6" y="95.7" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">contradicho o</text>
+<text x="421.6" y="107.9" font-family="DejaVu Sans, sans-serif" font-size="9.1" font-weight="400" fill="#16242C">no comprobado.</text>
+<line x1="458.8" y1="142.3" x2="458.8" y2="156.3" stroke="#28666A" stroke-width="1"/>
+<line x1="458.8" y1="156.3" x2="45.2" y2="156.3" stroke="#28666A" stroke-width="1"/>
+<line x1="45.2" y1="156.3" x2="45.2" y2="144.3" stroke="#28666A" stroke-width="1"/>
+<polygon points="45.2,144.3 47.597127693021015,148.6879128094519 42.80287230697899,148.6879128094519" fill="#28666A" stroke="#28666A"/>
+</svg>

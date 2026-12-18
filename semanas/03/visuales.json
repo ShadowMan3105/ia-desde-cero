@@ -1,0 +1,106 @@
+[
+  {
+    "id": "s03-b",
+    "tipo": "comparacion",
+    "titulo": "Piezas y contexto disponible",
+    "elementos": [
+      {
+        "titulo": "Palabra",
+        "texto": "Unidad del lenguaje; no equivale siempre a un token."
+      },
+      {
+        "titulo": "Token",
+        "texto": "Unidad de procesamiento: palabra, fragmento o signo."
+      },
+      {
+        "titulo": "Contexto",
+        "texto": "Información disponible para una respuesta concreta."
+      },
+      {
+        "titulo": "Capacidad finita",
+        "texto": "Depende del sistema; no hay una cifra universal."
+      }
+    ],
+    "pie": "Esquema conceptual. No representa la división exacta de una frase.",
+    "alt": "Comparación conceptual entre palabra, token, contexto y capacidad finita sin conteos universales."
+  },
+  {
+    "id": "s03-c",
+    "tipo": "flujo",
+    "titulo": "Prepara un contexto que ayude",
+    "elementos": [
+      {
+        "titulo": "1 Tarea",
+        "texto": "¿Qué resultado necesito ahora?"
+      },
+      {
+        "titulo": "2 Fuente vigente",
+        "texto": "Nombre, versión o fecha y hechos pertinentes."
+      },
+      {
+        "titulo": "3 Límites",
+        "texto": "Qué no inventar, compartir ni ejecutar."
+      },
+      {
+        "titulo": "4 Avance",
+        "texto": "Hecho, pendiente y siguiente paso."
+      }
+    ],
+    "pie": "Un resumen orienta; conserva la fuente para comprobarlo.",
+    "alt": "Cuatro piezas de contexto: tarea, fuente vigente, límites y avance con pendientes."
+  },
+  {
+    "id": "s03-d",
+    "tipo": "pantalla",
+    "titulo": "Ficha ficticia de progreso F03",
+    "elementos": [
+      {
+        "titulo": "Objetivo",
+        "texto": "Guía de tres pasos para organizar archivos."
+      },
+      {
+        "titulo": "Fuente · F03 v2",
+        "texto": "Carpeta; nombre AAAA-MM-DD_tema; revisar antes de compartir."
+      },
+      {
+        "titulo": "Título acordado",
+        "texto": "Organizar archivos."
+      },
+      {
+        "titulo": "Pendiente",
+        "texto": "Formato final de la guía."
+      },
+      {
+        "titulo": "Siguiente paso",
+        "texto": "Proponer tres pasos numerados; no compartir archivos."
+      }
+    ],
+    "pie": "Interfaz simulada. Un próximo paso todavía no es un hecho.",
+    "alt": "Ficha simulada F03 versión 2: objetivo, fuente, título acordado, formato pendiente y propuesta siguiente."
+  },
+  {
+    "id": "s03-f",
+    "tipo": "comparacion",
+    "titulo": "Cuatro conceptos que no son iguales",
+    "elementos": [
+      {
+        "titulo": "Historial visible",
+        "texto": "Conversación que puedes ver en la aplicación."
+      },
+      {
+        "titulo": "Contexto disponible",
+        "texto": "Información utilizada para una respuesta."
+      },
+      {
+        "titulo": "Memoria de aplicación",
+        "texto": "Funciones variables según servicio y configuración."
+      },
+      {
+        "titulo": "Fuente verificable",
+        "texto": "Dato original al que puedes volver para comprobar."
+      }
+    ],
+    "pie": "Guarda un registro útil; no supongas memoria completa.",
+    "alt": "Cuatro tarjetas distinguen historial, contexto, memoria de aplicación y fuente verificable."
+  }
+]

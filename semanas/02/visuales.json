@@ -1,0 +1,106 @@
+[
+  {
+    "id": "s02-b",
+    "tipo": "comparacion",
+    "titulo": "Funciones que pueden combinarse",
+    "elementos": [
+      {
+        "titulo": "Modelo",
+        "texto": "Produce resultados a partir de lo que recibe."
+      },
+      {
+        "titulo": "Aplicación",
+        "texto": "Interfaz y funciones con las que trabajas."
+      },
+      {
+        "titulo": "Base de datos",
+        "texto": "Organiza registros para consultar y actualizar."
+      },
+      {
+        "titulo": "Automatización",
+        "texto": "Ejecuta pasos definidos ante un inicio."
+      },
+      {
+        "titulo": "Versiones",
+        "texto": "Registra y permite comparar cambios de archivos."
+      }
+    ],
+    "pie": "Primero la necesidad; después la herramienta y sus permisos.",
+    "alt": "Cinco funciones separadas: modelo, aplicación, base de datos, automatización y versiones."
+  },
+  {
+    "id": "s02-c",
+    "tipo": "comparacion",
+    "titulo": "Cuatro nombres, funciones diferentes",
+    "elementos": [
+      {
+        "titulo": "Supabase",
+        "texto": "Plataforma con base de datos PostgreSQL y otros servicios."
+      },
+      {
+        "titulo": "n8n",
+        "texto": "Diseña automatizaciones mediante pasos conectados."
+      },
+      {
+        "titulo": "Git",
+        "texto": "Registra versiones y cambios de archivos."
+      },
+      {
+        "titulo": "GitHub",
+        "texto": "Aloja repositorios y facilita colaboración."
+      }
+    ],
+    "pie": "Git no es GitHub. No necesitas instalar nada para esta clase.",
+    "alt": "Tarjetas que relacionan Supabase con datos, n8n con flujos, Git con versiones y GitHub con colaboración."
+  },
+  {
+    "id": "s02-d",
+    "tipo": "pantalla",
+    "titulo": "Caso ficticio: reunión y sillas",
+    "elementos": [
+      {
+        "titulo": "Registro · lunes",
+        "texto": "Sala Azul: 16 sillas. Reunión prevista: 12 personas."
+      },
+      {
+        "titulo": "Borrador",
+        "texto": "La sala figura con 16 sillas; disponibilidad por confirmar."
+      },
+      {
+        "titulo": "Versiones del texto",
+        "texto": "Guardar versión inicial y versión revisada."
+      },
+      {
+        "titulo": "Reserva pendiente",
+        "texto": "El registro no demuestra que la sala esté reservada."
+      }
+    ],
+    "pie": "Interfaz simulada. Consultar y preparar no autoriza reservar.",
+    "alt": "Pantalla simulada con inventario de 16 sillas, borrador, versiones y reserva pendiente."
+  },
+  {
+    "id": "s02-f",
+    "tipo": "decision",
+    "titulo": "Antes de depender de una conexión",
+    "elementos": [
+      {
+        "titulo": "Función",
+        "texto": "¿La herramienta puede hacer esta tarea?"
+      },
+      {
+        "titulo": "Información",
+        "texto": "¿Qué datos están disponibles y autorizados?"
+      },
+      {
+        "titulo": "Alcance",
+        "texto": "¿Qué acción está permitida?"
+      },
+      {
+        "titulo": "Evidencia",
+        "texto": "¿Qué resultado permite comprobar lo ocurrido?"
+      }
+    ],
+    "pie": "Conectado no significa acceso a todo ni permiso para todo.",
+    "alt": "Cuatro puertas de revisión para una conexión: función, información, alcance y evidencia."
+  }
+]

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="166.0" viewBox="0 0 504 166.0" role="img" aria-labelledby="title desc">
+<title id="title">Taller del jueves: revisar datos</title>
+<desc id="desc">Pantalla simulada del taller del jueves: fuente, detalles añadidos y corrección.</desc>
+<metadata>Interfaz simulada. Compara cada afirmación con la fuente.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Taller del jueves: revisar datos</text>
+<rect x="0" y="28" width="504" height="25" rx="4" fill="#28666A" stroke="#28666A"/>
+<circle cx="12" cy="40" r="2.3" fill="#FFFFFF"/>
+<circle cx="24" cy="40" r="2.3" fill="#FFFFFF"/>
+<circle cx="36" cy="40" r="2.3" fill="#FFFFFF"/>
+<text x="58" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">PANTALLA SIMULADA · DATOS FICTICIOS</text>
+<rect x="0" y="53" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="53" x2="164" y2="80.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="67.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Fuente ficticia</text>
+<text x="174" y="67.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Jueves · archivos compartidos · una hora.</text>
+<rect x="0" y="80.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="80.5" x2="164" y2="108.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="94.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Respuesta inventada</text>
+<text x="174" y="94.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">9:00 · sala 2 · obligatorio · asistencia confirmada.</text>
+<rect x="0" y="108.0" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="108.0" x2="164" y2="135.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="122.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Sin respaldo</text>
+<text x="174" y="122.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">La fuente no confirma esos cuatro detalles.</text>
+<rect x="0" y="135.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="135.5" x2="164" y2="163.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="149.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Borrador corregido</text>
+<text x="174" y="149.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Jueves · una hora · hora y lugar por confirmar.</text>
+</svg>

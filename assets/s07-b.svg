@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="162" viewBox="0 0 504 162" role="img" aria-labelledby="title desc">
+<title id="title">Qué significa cada dato</title>
+<desc id="desc">Cada pedido tiene identificador, cantidad en carpetas y estado; las coincidencias se revisan antes de excluir registros.</desc>
+<metadata>Primero define qué representa una fila.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Qué significa cada dato</text>
+<rect x="0" y="28" width="504" height="29" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0" y="28" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="14" y="44" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Identificador</text>
+<text x="174" y="44" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Distingue un pedido de otro: Q11, Q12, Q13.</text>
+<rect x="8" y="62" width="496" height="29" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="8" y="62" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="22" y="78" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Cantidad y unidad</text>
+<text x="182" y="78" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Indica cuántas carpetas; no mezclar con cajas.</text>
+<rect x="16" y="96" width="488" height="29" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="16" y="96" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="30" y="112" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Estado</text>
+<text x="190" y="112" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Entregado o pendiente: cambia qué debemos contar.</text>
+<rect x="24" y="130" width="480" height="29" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="24" y="130" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="38" y="146" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Coincidencia</text>
+<text x="198" y="146" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Revisar y confirmar antes de excluir un registro.</text>
+</svg>

@@ -1,0 +1,86 @@
+{
+  "titulo": "IA desde cero para personal de oficina",
+  "version": "1.0",
+  "idioma": "es",
+  "sesiones": 12,
+  "minutos_por_sesion": 60,
+  "practica_sugerida_minutos": [
+    20,
+    30
+  ],
+  "datos": "ficticios",
+  "semanas": [
+    {
+      "numero": 1,
+      "titulo": "Qué es IA y cómo pedir ayuda",
+      "estudiante": "semanas/01/estudiante.md",
+      "maestro": "semanas/01/maestro.md"
+    },
+    {
+      "numero": 2,
+      "titulo": "Herramientas y funciones",
+      "estudiante": "semanas/02/estudiante.md",
+      "maestro": "semanas/02/maestro.md"
+    },
+    {
+      "numero": 3,
+      "titulo": "Tokens contexto y continuidad",
+      "estudiante": "semanas/03/estudiante.md",
+      "maestro": "semanas/03/maestro.md"
+    },
+    {
+      "numero": 4,
+      "titulo": "Verificar respuestas y cifras",
+      "estudiante": "semanas/04/estudiante.md",
+      "maestro": "semanas/04/maestro.md"
+    },
+    {
+      "numero": 5,
+      "titulo": "Redactar resumir y comparar documentos",
+      "estudiante": "semanas/05/estudiante.md",
+      "maestro": "semanas/05/maestro.md"
+    },
+    {
+      "numero": 6,
+      "titulo": "Aprender con imágenes y archivos",
+      "estudiante": "semanas/06/estudiante.md",
+      "maestro": "semanas/06/maestro.md"
+    },
+    {
+      "numero": 7,
+      "titulo": "Datos y hojas de cálculo",
+      "estudiante": "semanas/07/estudiante.md",
+      "maestro": "semanas/07/maestro.md"
+    },
+    {
+      "numero": 8,
+      "titulo": "Estudiar con un repositorio y una IA",
+      "estudiante": "semanas/08/estudiante.md",
+      "maestro": "semanas/08/maestro.md"
+    },
+    {
+      "numero": 9,
+      "titulo": "APIs y conexiones",
+      "estudiante": "semanas/09/estudiante.md",
+      "maestro": "semanas/09/maestro.md"
+    },
+    {
+      "numero": 10,
+      "titulo": "Automatizaciones con n8n",
+      "estudiante": "semanas/10/estudiante.md",
+      "maestro": "semanas/10/maestro.md"
+    },
+    {
+      "numero": 11,
+      "titulo": "RAG y agentes",
+      "estudiante": "semanas/11/estudiante.md",
+      "maestro": "semanas/11/maestro.md"
+    },
+    {
+      "numero": 12,
+      "titulo": "Proyecto final de oficina",
+      "estudiante": "semanas/12/estudiante.md",
+      "maestro": "semanas/12/maestro.md"
+    }
+  ]
+}

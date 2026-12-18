@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="127.0" viewBox="0 0 504 127.0" role="img" aria-labelledby="title desc">
+<title id="title">Tres tareas, una fuente</title>
+<desc id="desc">Tres tareas distintas: redactar, resumir y comparar; todas requieren revisión contra la fuente.</desc>
+<metadata>La tarea cambia; los hechos y las dudas deben conservarse.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Tres tareas, una fuente</text>
+<rect x="0.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="0.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Redactar</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Adaptar un mensaje</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">para una persona y</text>
+<text x="9.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">una necesidad.</text>
+<rect x="129.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="129.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Resumir</text>
+<text x="138.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Reducir extensión</text>
+<text x="138.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">sin perder</text>
+<text x="138.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">condiciones</text>
+<text x="138.0" y="108.7" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">esenciales.</text>
+<rect x="258.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="258.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Comparar</text>
+<text x="267.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Localizar</text>
+<text x="267.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">coincidencias y</text>
+<text x="267.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">diferencias entre</text>
+<text x="267.0" y="108.7" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">versiones.</text>
+<rect x="387.0" y="28" width="117.0" height="96.0" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="387.0" y="28" width="117.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Revisar</text>
+<text x="396.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Volver a la fuente</text>
+<text x="396.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">antes de utilizar el</text>
+<text x="396.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">texto.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="162" viewBox="0 0 504 162" role="img" aria-labelledby="title desc">
+<title id="title">Evidencia del proyecto</title>
+<desc id="desc">El portafolio reúne fuentes y prompt, borrador y verificaciones, visual y flujo, explicación y mejora.</desc>
+<metadata>Las piezas deben ser coherentes; pueden caber en una o dos hojas.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Evidencia del proyecto</text>
+<rect x="0" y="28" width="504" height="29" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0" y="28" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="14" y="44" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Fuentes y encargo</text>
+<text x="174" y="44" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Documentos identificados y prompt claro.</text>
+<rect x="8" y="62" width="496" height="29" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="8" y="62" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="22" y="78" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Borrador y revisión</text>
+<text x="182" y="78" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Texto breve, operaciones y comparación con fuente.</text>
+<rect x="16" y="96" width="488" height="29" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="16" y="96" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="30" y="112" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Visual y flujo</text>
+<text x="190" y="112" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Cantidades legibles y punto de parada.</text>
+<rect x="24" y="130" width="480" height="29" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="24" y="130" width="5" height="29" rx="0" fill="#28666A" stroke="#28666A"/>
+<text x="38" y="146" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Explicación y mejora</text>
+<text x="198" y="146" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Decisión justificada, corrección y variante.</text>
+</svg>

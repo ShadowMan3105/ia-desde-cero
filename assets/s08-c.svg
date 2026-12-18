@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="102.4" viewBox="0 0 504 102.4" role="img" aria-labelledby="title desc">
+<title id="title">¿La IA puede leer la fuente?</title>
+<desc id="desc">Dos opciones de acceso: comprobar la lectura disponible o usar un fragmento ficticio si no hay acceso. En ambos casos, pedir pregunta, pista y esperar el intento.</desc>
+<metadata>Dar contexto no equivale a reentrenar el modelo.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">¿La IA puede leer la fuente?</text>
+<rect x="0.0" y="28" width="160.0" height="71.4" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="0.0" y="28" width="160.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Lectura disponible</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Comprobar archivo, versión y</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">evidencia contra la fuente.</text>
+<rect x="172.0" y="28" width="160.0" height="71.4" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="172.0" y="28" width="160.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="181.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Sin lectura disponible</text>
+<text x="181.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Usar el fragmento ficticio</text>
+<text x="181.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">impreso; reconocer el límite.</text>
+<rect x="344.0" y="28" width="160.0" height="71.4" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="344.0" y="28" width="160.0" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="353.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Tutoría en ambos casos</text>
+<text x="353.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Pregunta, pista y espera del</text>
+<text x="353.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">intento antes de resolver.</text>
+</svg>

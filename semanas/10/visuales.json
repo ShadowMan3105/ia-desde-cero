@@ -1,0 +1,98 @@
+[
+  {
+    "id": "s10-b",
+    "tipo": "flujo",
+    "titulo": "Un flujo sin acciones externas",
+    "elementos": [
+      {
+        "titulo": "Inicio manual",
+        "texto": "Una persona comienza la prueba en papel."
+      },
+      {
+        "titulo": "Datos y regla",
+        "texto": "Leer solicitud y comprobar cantidad."
+      },
+      {
+        "titulo": "Revisión",
+        "texto": "Examinar la propuesta preparada."
+      },
+      {
+        "titulo": "Salida simulada",
+        "texto": "Registrar resultado; sin compra ni envío."
+      }
+    ],
+    "pie": "Un nodo representa un paso. Este ejercicio no activa ni conecta servicios.",
+    "alt": "El flujo empieza manualmente, recibe datos ficticios, aplica una regla y termina en revisión y salida simulada."
+  },
+  {
+    "id": "s10-c",
+    "tipo": "decision",
+    "titulo": "Aplicar las reglas en orden",
+    "elementos": [
+      {
+        "titulo": "1 · Campos",
+        "texto": "Si falta identificador o cantidad: incompleta."
+      },
+      {
+        "titulo": "2 · Repetidas",
+        "texto": "Si el identificador ya apareció: no duplicar."
+      },
+      {
+        "titulo": "3 · Cantidad",
+        "texto": "1–10: propuesta; más de 10: revisión especial."
+      },
+      {
+        "titulo": "4 · Registro",
+        "texto": "Anotar resultado; no reservar, comprar ni enviar."
+      }
+    ],
+    "pie": "Otros valores van a revisión por dato inválido. Registro inicial vacío.",
+    "alt": "Primero se comprueban campos, después identificadores repetidos, luego cantidades y finalmente se registra el resultado."
+  },
+  {
+    "id": "s10-d",
+    "tipo": "tabla",
+    "titulo": "Registro de prueba · simulado",
+    "elementos": [
+      {
+        "titulo": "Entrada 1",
+        "texto": "SOL-11 · 4 carpetas · identificador nuevo."
+      },
+      {
+        "titulo": "Resultado 1",
+        "texto": "Una propuesta simple; queda pendiente de revisión."
+      },
+      {
+        "titulo": "Entrada 2",
+        "texto": "SOL-11 · 4 carpetas · identificador repetido."
+      },
+      {
+        "titulo": "Resultado 2",
+        "texto": "Repetida; no prepara otra propuesta."
+      }
+    ],
+    "pie": "Dos entradas, una propuesta, ninguna compra. El identificador controla la repetición.",
+    "alt": "Registro simulado con SOL-11 dos veces: la primera entrada produce una propuesta y la segunda se marca repetida."
+  },
+  {
+    "id": "s10-f",
+    "tipo": "comparacion",
+    "titulo": "Muestra y límites son diferentes",
+    "elementos": [
+      {
+        "titulo": "Datos fijados",
+        "texto": "Reutilizan una muestra durante ciertas pruebas."
+      },
+      {
+        "titulo": "Límite del aula",
+        "texto": "Sin conexiones, credenciales ni nodos de envío."
+      },
+      {
+        "titulo": "Resultado incierto",
+        "texto": "Comprobar qué ocurrió antes de reintentar."
+      }
+    ],
+    "pie": "Pinned data no es una barrera de seguridad ni impide efectos de otros pasos.",
+    "alt": "La muestra fijada facilita pruebas; el aula evita efectos externos al carecer de conexiones y pasos de envío; un resultado incierto exige comprobar."
+  }
+]

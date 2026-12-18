@@ -1,0 +1,102 @@
+[
+  {
+    "id": "s12-b",
+    "tipo": "capas",
+    "titulo": "Evidencia del proyecto",
+    "elementos": [
+      {
+        "titulo": "Fuentes y encargo",
+        "texto": "Documentos identificados y prompt claro."
+      },
+      {
+        "titulo": "Borrador y revisión",
+        "texto": "Texto breve, operaciones y comparación con fuente."
+      },
+      {
+        "titulo": "Visual y flujo",
+        "texto": "Cantidades legibles y punto de parada."
+      },
+      {
+        "titulo": "Explicación y mejora",
+        "texto": "Decisión justificada, corrección y variante."
+      }
+    ],
+    "pie": "Las piezas deben ser coherentes; pueden caber en una o dos hojas.",
+    "alt": "El portafolio reúne fuentes y prompt, borrador y verificaciones, visual y flujo, explicación y mejora."
+  },
+  {
+    "id": "s12-c",
+    "tipo": "tabla",
+    "titulo": "Taller Faro · fuentes simuladas",
+    "elementos": [
+      {
+        "titulo": "Carpetas",
+        "texto": "F1: 18 disponibles · F2: 24 necesarias."
+      },
+      {
+        "titulo": "Marcadores",
+        "texto": "F1: 12 disponibles · F2: 8 necesarios."
+      },
+      {
+        "titulo": "Blocs de notas",
+        "texto": "F1: 5 disponibles · F2: 10 necesarios."
+      },
+      {
+        "titulo": "Actualizaciones",
+        "texto": "Lunes 13: F1 a las 08:00; F2 a las 09:00."
+      }
+    ],
+    "pie": "Todas son unidades individuales. Fuentes versión 1 vigente; sólo se prepara un reporte.",
+    "alt": "Comparación simulada de existencias y necesidades: carpetas 18 y 24, marcadores 12 y 8, blocs 5 y 10; fechas visibles."
+  },
+  {
+    "id": "s12-d",
+    "tipo": "tabla",
+    "titulo": "Etiquetas · ejemplo guiado",
+    "elementos": [
+      {
+        "titulo": "E1 · disponibles",
+        "texto": "8 etiquetas; lunes a las 10:00."
+      },
+      {
+        "titulo": "E2 · necesarias",
+        "texto": "10 etiquetas según el plan vigente."
+      },
+      {
+        "titulo": "Comprobación",
+        "texto": "10 − 8 = 2 etiquetas faltantes."
+      },
+      {
+        "titulo": "Resultado",
+        "texto": "Borrador para revisar; no se compra ni se envía."
+      }
+    ],
+    "pie": "Este ejemplo es distinto del proyecto: conserva fuente, unidad y autorización.",
+    "alt": "Ejemplo resuelto de etiquetas: ocho disponibles y diez necesarias producen un faltante de dos; el trabajo termina en borrador."
+  },
+  {
+    "id": "s12-f",
+    "tipo": "ciclo",
+    "titulo": "Revisar y dejar evidencia",
+    "elementos": [
+      {
+        "titulo": "Comparar fuentes",
+        "texto": "Comprobar referencia, versión y fecha."
+      },
+      {
+        "titulo": "Verificar números",
+        "texto": "Revisar operación, unidades y visual."
+      },
+      {
+        "titulo": "Revisar alcance",
+        "texto": "Confirmar el punto de parada autorizado."
+      },
+      {
+        "titulo": "Explicar mejora",
+        "texto": "Registrar cambio, motivo y respuesta a variante."
+      }
+    ],
+    "pie": "Rúbrica visible: siete criterios, 0–2 puntos cada uno. Corregir forma parte de aprender.",
+    "alt": "Un ciclo revisa fuentes, números y visual, autorización y explicación de una mejora antes de conservar el portafolio."
+  }
+]

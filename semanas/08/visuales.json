@@ -1,0 +1,98 @@
+[
+  {
+    "id": "s08-b",
+    "tipo": "comparacion",
+    "titulo": "Cuatro palabras para orientarte",
+    "elementos": [
+      {
+        "titulo": "Repositorio",
+        "texto": "Organiza los materiales de un proyecto."
+      },
+      {
+        "titulo": "Git",
+        "texto": "Herramienta para controlar versiones y consultar cambios."
+      },
+      {
+        "titulo": "GitHub",
+        "texto": "Servicio que puede alojar repositorios y colaborar."
+      },
+      {
+        "titulo": "README",
+        "texto": "Archivo de orientación: qué contiene y por dónde empezar."
+      }
+    ],
+    "pie": "Leer el material del curso no exige instalar Git ni abrir una cuenta.",
+    "alt": "Un repositorio organiza materiales; Git controla versiones; GitHub puede alojarlos; README orienta la lectura."
+  },
+  {
+    "id": "s08-c",
+    "tipo": "comparacion",
+    "titulo": "¿La IA puede leer la fuente?",
+    "elementos": [
+      {
+        "titulo": "Lectura disponible",
+        "texto": "Comprobar archivo, versión y evidencia contra la fuente."
+      },
+      {
+        "titulo": "Sin lectura disponible",
+        "texto": "Usar el fragmento ficticio impreso; reconocer el límite."
+      },
+      {
+        "titulo": "Tutoría en ambos casos",
+        "texto": "Pregunta, pista y espera del intento antes de resolver."
+      }
+    ],
+    "pie": "Dar contexto no equivale a reentrenar el modelo.",
+    "alt": "Dos opciones de acceso: comprobar la lectura disponible o usar un fragmento ficticio si no hay acceso. En ambos casos, pedir pregunta, pista y esperar el intento."
+  },
+  {
+    "id": "s08-d",
+    "tipo": "pantalla",
+    "titulo": "SIMULACIÓN: Repositorio de estudio",
+    "elementos": [
+      {
+        "titulo": "README.md",
+        "texto": "Empieza por lecciones/aviso.md, versión v2."
+      },
+      {
+        "titulo": "lecciones/aviso.md",
+        "texto": "v2 · Reunión: 9 de julio, 14:00. Sala pendiente."
+      },
+      {
+        "titulo": "guias/soluciones.md",
+        "texto": "Ejemplo resuelto público; consultarlo está permitido."
+      },
+      {
+        "titulo": "Registro personal",
+        "texto": "Se guarda aparte: fuente, logro, duda y próximo paso."
+      }
+    ],
+    "pie": "Rutas ficticias para aprender; no son enlaces a un servicio.",
+    "alt": "Repositorio simulado con README que señala lecciones/aviso.md v2, la lección de reunión con sala pendiente y una guía pública; el progreso personal queda aparte."
+  },
+  {
+    "id": "s08-f",
+    "tipo": "ciclo",
+    "titulo": "Un ciclo para continuar estudiando",
+    "elementos": [
+      {
+        "titulo": "Leer",
+        "texto": "Identificar archivo, versión y fragmento disponible."
+      },
+      {
+        "titulo": "Intentar",
+        "texto": "Responder antes de pedir una solución completa."
+      },
+      {
+        "titulo": "Comprobar",
+        "texto": "Contrastar respuesta, fuente y explicación."
+      },
+      {
+        "titulo": "Registrar",
+        "texto": "Guardar logro, duda y próximo paso en un lugar personal."
+      }
+    ],
+    "pie": "El ciclo funciona también en papel y sin un conector.",
+    "alt": "Ciclo de estudio con cuatro etapas: leer, intentar, comprobar y registrar el próximo paso."
+  }
+]

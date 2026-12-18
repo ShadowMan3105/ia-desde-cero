@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="127.5" viewBox="0 0 504 127.5" role="img" aria-labelledby="title desc">
+<title id="title">Del estado a la evidencia</title>
+<desc id="desc">Comparación entre etiqueta de estado, afirmación de envío, registro de evidencia y límite de verificación.</desc>
+<metadata>Un borrador no demuestra un envío; repetir puede crear duplicados.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Del estado a la evidencia</text>
+<rect x="0.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="0.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Etiqueta</text>
+<text x="9.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Listo o completado:</text>
+<text x="9.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">¿qué paso terminó?</text>
+<rect x="129.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="129.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Afirmación</text>
+<text x="138.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Ejemplo: el aviso fue</text>
+<text x="138.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">enviado al equipo.</text>
+<rect x="258.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="258.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Evidencia</text>
+<text x="267.0" y="56.8" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">necesaria</text>
+<text x="267.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Registro del servicio:</text>
+<text x="267.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">destinatario y</text>
+<text x="267.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">resultado.</text>
+<rect x="387.0" y="28" width="117.0" height="96.5" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<rect x="387.0" y="28" width="117.0" height="39.6" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Si falta evidencia</text>
+<text x="396.0" y="84.6" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">No comprobado.</text>
+<text x="396.0" y="96.89999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Revisar antes de</text>
+<text x="396.0" y="109.19999999999999" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">repetir la acción.</text>
+</svg>

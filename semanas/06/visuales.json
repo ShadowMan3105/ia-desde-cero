@@ -1,0 +1,102 @@
+[
+  {
+    "id": "s06-b",
+    "tipo": "comparacion",
+    "titulo": "No todos los archivos se leen igual",
+    "elementos": [
+      {
+        "titulo": "Imagen",
+        "texto": "Una vista de letras, números, objetos o una pantalla."
+      },
+      {
+        "titulo": "Documento",
+        "texto": "Puede mezclar texto seleccionable y páginas escaneadas."
+      },
+      {
+        "titulo": "Hoja",
+        "texto": "Datos organizados en celdas; también puede tener imágenes."
+      },
+      {
+        "titulo": "OCR",
+        "texto": "Convierte caracteres visibles en texto; puede equivocarse."
+      }
+    ],
+    "pie": "OCR: Optical Character Recognition, reconocimiento óptico de caracteres.",
+    "alt": "Una imagen, un documento y una hoja presentan datos de distintas formas; OCR reconoce caracteres visibles con posibles errores."
+  },
+  {
+    "id": "s06-c",
+    "tipo": "flujo",
+    "titulo": "Leer sin completar lo desconocido",
+    "elementos": [
+      {
+        "titulo": "Delimitar",
+        "texto": "Indicar qué zona, filas y campos necesitas."
+      },
+      {
+        "titulo": "Transcribir",
+        "texto": "Conservar identificadores, cantidades y unidades."
+      },
+      {
+        "titulo": "Marcar dudas",
+        "texto": "Usar ilegible o no visible sin adivinar."
+      },
+      {
+        "titulo": "Comprobar",
+        "texto": "Comparar cada dato con la fuente disponible."
+      }
+    ],
+    "pie": "Una captura no demuestra por sí sola el estado actual de un sistema.",
+    "alt": "Cuatro etapas de lectura: delimitar, transcribir, marcar dudas y comprobar."
+  },
+  {
+    "id": "s06-d",
+    "tipo": "pantalla",
+    "titulo": "SIMULACIÓN: Pedidos de carpetas",
+    "elementos": [
+      {
+        "titulo": "P41",
+        "texto": "Cantidad: 6 unidades."
+      },
+      {
+        "titulo": "P42",
+        "texto": "Cantidad: 8 unidades."
+      },
+      {
+        "titulo": "P43",
+        "texto": "Cantidad: ? unidades. El signo representa dato ilegible."
+      },
+      {
+        "titulo": "Hora mostrada",
+        "texto": "Actualizado: 10:15. No confirma el estado actual."
+      }
+    ],
+    "pie": "Pantalla ficticia. Una cantidad desconocida impide calcular el total.",
+    "alt": "Pantalla simulada: P41 tiene 6 unidades, P42 tiene 8 y P43 una cantidad ilegible; hora mostrada 10:15."
+  },
+  {
+    "id": "s06-f",
+    "tipo": "decision",
+    "titulo": "Antes de compartir un archivo",
+    "elementos": [
+      {
+        "titulo": "Permiso",
+        "texto": "¿Está autorizado usar este contenido?"
+      },
+      {
+        "titulo": "Destino",
+        "texto": "¿La herramienta está aprobada para esos datos?"
+      },
+      {
+        "titulo": "Necesidad",
+        "texto": "¿Se comparte sólo la información necesaria?"
+      },
+      {
+        "titulo": "Revisión final",
+        "texto": "¿La copia final conserva información que no debe salir?"
+      }
+    ],
+    "pie": "En clase se trabaja con material ficticio creado desde cero.",
+    "alt": "Cuatro controles antes de compartir: permiso, destino, necesidad y revisión de la copia final."
+  }
+]

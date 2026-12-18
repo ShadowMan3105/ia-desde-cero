@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="166.0" viewBox="0 0 504 166.0" role="img" aria-labelledby="title desc">
+<title id="title">Archivo Aula Clara · simulado</title>
+<desc id="desc">Tres fichas simuladas muestran una norma vigente de carpetas, una archivada y una de proyectores; ninguna informa el canal de prórroga.</desc>
+<metadata>La respuesta debe citar AC-2, secciones 1 y 2, y reconocer lo que falta.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Archivo Aula Clara · simulado</text>
+<rect x="0" y="28" width="504" height="25" rx="4" fill="#28666A" stroke="#28666A"/>
+<circle cx="12" cy="40" r="2.3" fill="#FFFFFF"/>
+<circle cx="24" cy="40" r="2.3" fill="#FFFFFF"/>
+<circle cx="36" cy="40" r="2.3" fill="#FFFFFF"/>
+<text x="58" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">PANTALLA SIMULADA · DATOS FICTICIOS</text>
+<rect x="0" y="53" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="53" x2="164" y2="80.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="67.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">AC-2 · vigente</text>
+<text x="174" y="67.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Carpetas: 7 días; prórroga con revisión.</text>
+<rect x="0" y="80.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="80.5" x2="164" y2="108.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="94.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">AC-1 · archivada</text>
+<text x="174" y="94.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Carpetas: 5 días; versión anterior.</text>
+<rect x="0" y="108.0" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="108.0" x2="164" y2="135.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="122.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">AP-1 · otro material</text>
+<text x="174" y="122.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Proyectores: 1 día; no responde sobre carpetas.</text>
+<rect x="0" y="135.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="135.5" x2="164" y2="163.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="149.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Dato no incluido</text>
+<text x="174" y="149.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">No consta el canal para solicitar prórroga.</text>
+</svg>

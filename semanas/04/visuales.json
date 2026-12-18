@@ -1,0 +1,110 @@
+[
+  {
+    "id": "s04-b",
+    "tipo": "flujo",
+    "titulo": "Seis preguntas en cuatro estaciones",
+    "elementos": [
+      {
+        "titulo": "Fuente + fecha",
+        "texto": "¿De dónde sale? ¿Cuándo se elaboró o actualizó?"
+      },
+      {
+        "titulo": "Período",
+        "texto": "¿Qué días, semana o mes cubre?"
+      },
+      {
+        "titulo": "Unidad + operación",
+        "texto": "¿Qué se mide? ¿Cómo se obtiene el resultado?"
+      },
+      {
+        "titulo": "Límites",
+        "texto": "¿Qué NO permite concluir esta fuente?"
+      }
+    ],
+    "pie": "Fecha del informe y período de los datos pueden ser distintos.",
+    "alt": "Ruta de cuatro estaciones que reúne fuente, fecha, período, unidad, operación y límites."
+  },
+  {
+    "id": "s04-c",
+    "tipo": "ciclo",
+    "titulo": "Verifica una afirmación cada vez",
+    "elementos": [
+      {
+        "titulo": "Afirmación",
+        "texto": "Separa exactamente qué quieres comprobar."
+      },
+      {
+        "titulo": "Dato y fuente",
+        "texto": "Localiza el respaldo o anota que falta."
+      },
+      {
+        "titulo": "Comparación",
+        "texto": "Revisa significado, unidad y período."
+      },
+      {
+        "titulo": "Operación",
+        "texto": "Recalcula si la afirmación incluye una cifra."
+      },
+      {
+        "titulo": "Conclusión",
+        "texto": "Respaldado, contradicho o no comprobado."
+      }
+    ],
+    "pie": "No comprobado no equivale a falso. Un dato ausente no es cero.",
+    "alt": "Ciclo de afirmación, fuente, comparación, cálculo y clasificación de la conclusión."
+  },
+  {
+    "id": "s04-d",
+    "tipo": "tabla",
+    "titulo": "R04 v1 · solicitudes recibidas",
+    "elementos": [
+      {
+        "titulo": "5 de octubre",
+        "texto": "12 solicitudes recibidas."
+      },
+      {
+        "titulo": "6 de octubre",
+        "texto": "18 solicitudes recibidas."
+      },
+      {
+        "titulo": "7 de octubre",
+        "texto": "10 solicitudes recibidas."
+      },
+      {
+        "titulo": "Total del período",
+        "texto": "12 + 18 + 10 = 40 recibidas."
+      },
+      {
+        "titulo": "Alcance",
+        "texto": "Tres días; no hay registro de solicitudes resueltas."
+      }
+    ],
+    "pie": "Tabla ficticia. Elaborada el 8 de octubre de 2026.",
+    "alt": "Tabla ficticia del 5 al 7 de octubre con cantidades 12, 18 y 10; suma 40 solicitudes recibidas."
+  },
+  {
+    "id": "s04-f",
+    "tipo": "comparacion",
+    "titulo": "Del estado a la evidencia",
+    "elementos": [
+      {
+        "titulo": "Etiqueta",
+        "texto": "Listo o completado: ¿qué paso terminó?"
+      },
+      {
+        "titulo": "Afirmación",
+        "texto": "Ejemplo: el aviso fue enviado al equipo."
+      },
+      {
+        "titulo": "Evidencia necesaria",
+        "texto": "Registro del servicio: destinatario y resultado."
+      },
+      {
+        "titulo": "Si falta evidencia",
+        "texto": "No comprobado. Revisar antes de repetir la acción."
+      }
+    ],
+    "pie": "Un borrador no demuestra un envío; repetir puede crear duplicados.",
+    "alt": "Comparación entre etiqueta de estado, afirmación de envío, registro de evidencia y límite de verificación."
+  }
+]

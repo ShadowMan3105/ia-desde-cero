@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="166.0" viewBox="0 0 504 166.0" role="img" aria-labelledby="title desc">
+<title id="title">Caso ficticio: reunión y sillas</title>
+<desc id="desc">Pantalla simulada con inventario de 16 sillas, borrador, versiones y reserva pendiente.</desc>
+<metadata>Interfaz simulada. Consultar y preparar no autoriza reservar.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Caso ficticio: reunión y sillas</text>
+<rect x="0" y="28" width="504" height="25" rx="4" fill="#28666A" stroke="#28666A"/>
+<circle cx="12" cy="40" r="2.3" fill="#FFFFFF"/>
+<circle cx="24" cy="40" r="2.3" fill="#FFFFFF"/>
+<circle cx="36" cy="40" r="2.3" fill="#FFFFFF"/>
+<text x="58" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">PANTALLA SIMULADA · DATOS FICTICIOS</text>
+<rect x="0" y="53" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="53" x2="164" y2="80.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="67.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Registro · lunes</text>
+<text x="174" y="67.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Sala Azul: 16 sillas. Reunión prevista: 12 personas.</text>
+<rect x="0" y="80.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="80.5" x2="164" y2="108.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="94.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Borrador</text>
+<text x="174" y="94.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">La sala figura con 16 sillas; disponibilidad por confirmar.</text>
+<rect x="0" y="108.0" width="504" height="27.5" rx="0" fill="#F7F9F9" stroke="#AAB9BE"/>
+<line x1="164" y1="108.0" x2="164" y2="135.5" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="122.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Versiones del texto</text>
+<text x="174" y="122.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Guardar versión inicial y versión revisada.</text>
+<rect x="0" y="135.5" width="504" height="27.5" rx="0" fill="#FFFFFF" stroke="#AAB9BE"/>
+<line x1="164" y1="135.5" x2="164" y2="163.0" stroke="#AAB9BE" stroke-width="0.5"/>
+<text x="10" y="149.5" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="700" fill="#16242C">Reserva pendiente</text>
+<text x="174" y="149.5" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">El registro no demuestra que la sala esté reservada.</text>
+</svg>

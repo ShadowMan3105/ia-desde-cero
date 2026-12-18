@@ -1,0 +1,102 @@
+[
+  {
+    "id": "s01-b",
+    "tipo": "capas",
+    "titulo": "Aplicación, modelo y LLM",
+    "elementos": [
+      {
+        "titulo": "Aplicación",
+        "texto": "Interfaz y funciones. Puede usar modelos y herramientas."
+      },
+      {
+        "titulo": "Modelo",
+        "texto": "Componente entrenado para aprender patrones."
+      },
+      {
+        "titulo": "L · Large",
+        "texto": "Gran escala. No significa saberlo todo."
+      },
+      {
+        "titulo": "L · Language",
+        "texto": "Lenguaje: redactar, resumir, explicar."
+      },
+      {
+        "titulo": "M · Model",
+        "texto": "Modelo: un componente, no la aplicación completa."
+      }
+    ],
+    "pie": "Una aplicación no busca en internet necesariamente.",
+    "alt": "Aplicación y modelo diferenciados; tres tarjetas expanden Large Language Model."
+  },
+  {
+    "id": "s01-c",
+    "tipo": "flujo",
+    "titulo": "Una petición en cuatro partes",
+    "elementos": [
+      {
+        "titulo": "1 Necesidad",
+        "texto": "¿Qué resultado necesito?"
+      },
+      {
+        "titulo": "2 Información",
+        "texto": "¿Qué datos autorizados puede utilizar?"
+      },
+      {
+        "titulo": "3 Límites",
+        "texto": "¿Qué no debe inventar ni hacer?"
+      },
+      {
+        "titulo": "4 Presentación",
+        "texto": "¿Cómo quiero recibir el resultado?"
+      }
+    ],
+    "pie": "No hay una frase mágica: puedes aclarar la petición.",
+    "alt": "Cuatro tarjetas para necesidad, información, límites y presentación."
+  },
+  {
+    "id": "s01-d",
+    "tipo": "pantalla",
+    "titulo": "Taller del jueves: revisar datos",
+    "elementos": [
+      {
+        "titulo": "Fuente ficticia",
+        "texto": "Jueves · archivos compartidos · una hora."
+      },
+      {
+        "titulo": "Respuesta inventada",
+        "texto": "9:00 · sala 2 · obligatorio · asistencia confirmada."
+      },
+      {
+        "titulo": "Sin respaldo",
+        "texto": "La fuente no confirma esos cuatro detalles."
+      },
+      {
+        "titulo": "Borrador corregido",
+        "texto": "Jueves · una hora · hora y lugar por confirmar."
+      }
+    ],
+    "pie": "Interfaz simulada. Compara cada afirmación con la fuente.",
+    "alt": "Pantalla simulada del taller del jueves: fuente, detalles añadidos y corrección."
+  },
+  {
+    "id": "s01-f",
+    "tipo": "comparacion",
+    "titulo": "¿Qué efecto estoy pidiendo?",
+    "elementos": [
+      {
+        "titulo": "Entender",
+        "texto": "Explícame una base de datos. Recibo una explicación."
+      },
+      {
+        "titulo": "Preparar",
+        "texto": "Redacta un borrador. Lo reviso antes de usarlo."
+      },
+      {
+        "titulo": "Actuar",
+        "texto": "Envía o borra. Afecta algo fuera del chat."
+      }
+    ],
+    "pie": "Preparar no autoriza actuar. En clase no ejecutamos cambios.",
+    "alt": "Comparación de entender, preparar y actuar mediante ejemplos de oficina."
+  }
+]

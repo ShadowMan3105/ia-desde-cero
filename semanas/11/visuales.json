@@ -1,0 +1,98 @@
+[
+  {
+    "id": "s11-b",
+    "tipo": "flujo",
+    "titulo": "RAG: recuperar para responder",
+    "elementos": [
+      {
+        "titulo": "Pregunta",
+        "texto": "Precisar qué información hace falta."
+      },
+      {
+        "titulo": "Recuperación",
+        "texto": "Seleccionar fragmentos pertinentes y vigentes."
+      },
+      {
+        "titulo": "Contexto",
+        "texto": "Aportar esos fragmentos para la respuesta."
+      },
+      {
+        "titulo": "Respuesta y revisión",
+        "texto": "Citar y comprobar cada afirmación importante."
+      }
+    ],
+    "pie": "Recuperar contexto no es reentrenar. La selección y la respuesta pueden fallar.",
+    "alt": "Una pregunta orienta la recuperación de fragmentos, que se añaden como contexto para redactar y verificar una respuesta con referencias."
+  },
+  {
+    "id": "s11-c",
+    "tipo": "decision",
+    "titulo": "Un agente elige pasos con límites",
+    "elementos": [
+      {
+        "titulo": "Objetivo",
+        "texto": "Buscar la regla y preparar explicación."
+      },
+      {
+        "titulo": "Elegir herramientas",
+        "texto": "Buscar y leer fuentes autorizadas."
+      },
+      {
+        "titulo": "Revisar lo encontrado",
+        "texto": "¿Basta la evidencia o hace falta otra fuente?"
+      },
+      {
+        "titulo": "Límite de acción",
+        "texto": "Reservar o enviar queda fuera del encargo."
+      }
+    ],
+    "pie": "La capacidad de una herramienta no equivale a permiso para usarla en cualquier tarea.",
+    "alt": "El agente decide qué buscar y leer para responder, pero debe detener una reserva o un envío que no esté autorizado."
+  },
+  {
+    "id": "s11-d",
+    "tipo": "pantalla",
+    "titulo": "Archivo Aula Clara · simulado",
+    "elementos": [
+      {
+        "titulo": "AC-2 · vigente",
+        "texto": "Carpetas: 7 días; prórroga con revisión."
+      },
+      {
+        "titulo": "AC-1 · archivada",
+        "texto": "Carpetas: 5 días; versión anterior."
+      },
+      {
+        "titulo": "AP-1 · otro material",
+        "texto": "Proyectores: 1 día; no responde sobre carpetas."
+      },
+      {
+        "titulo": "Dato no incluido",
+        "texto": "No consta el canal para solicitar prórroga."
+      }
+    ],
+    "pie": "La respuesta debe citar AC-2, secciones 1 y 2, y reconocer lo que falta.",
+    "alt": "Tres fichas simuladas muestran una norma vigente de carpetas, una archivada y una de proyectores; ninguna informa el canal de prórroga."
+  },
+  {
+    "id": "s11-f",
+    "tipo": "capas",
+    "titulo": "Tres comprobaciones diferentes",
+    "elementos": [
+      {
+        "titulo": "Fuente",
+        "texto": "¿Pertinente, vigente y suficiente?"
+      },
+      {
+        "titulo": "Afirmación",
+        "texto": "¿La sección respalda exactamente lo dicho?"
+      },
+      {
+        "titulo": "Acción",
+        "texto": "¿Está dentro del encargo y los permisos?"
+      }
+    ],
+    "pie": "El contenido recuperado no concede permiso ni cambia las instrucciones del usuario.",
+    "alt": "Tres capas independientes revisan la fuente, el respaldo de una afirmación y la autorización de una acción externa."
+  }
+]

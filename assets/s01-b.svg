@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="200" viewBox="0 0 504 200" role="img" aria-labelledby="title desc">
+<title id="title">Aplicación, modelo y LLM</title>
+<desc id="desc">Aplicación y modelo diferenciados; tres tarjetas expanden Large Language Model.</desc>
+<metadata>Una aplicación no busca en internet necesariamente.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Aplicación, modelo y LLM</text>
+<rect x="0" y="28" width="504" height="72" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<text x="12" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="10.5" font-weight="700" fill="#16242C">Aplicación</text>
+<text x="164" y="45.0" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Interfaz y funciones. Puede usar modelos y herramientas.</text>
+<rect x="12" y="62" width="480" height="29" rx="5" fill="#FFFFFF" stroke="#28666A"/>
+<text x="22" y="81.0" font-family="DejaVu Sans, sans-serif" font-size="9.8" font-weight="700" fill="#16242C">Modelo</text>
+<text x="144" y="81.0" font-family="DejaVu Sans, sans-serif" font-size="9" font-weight="400" fill="#16242C">Componente entrenado para aprender patrones.</text>
+<rect x="0.0" y="110" width="161.33333333333334" height="87" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<text x="10.0" y="130.0" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#16242C">L · Large</text>
+<text x="10.0" y="150.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Gran escala. No significa</text>
+<text x="10.0" y="162.555" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">saberlo todo.</text>
+<rect x="171.33333333333334" y="110" width="161.33333333333334" height="87" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<text x="181.33333333333334" y="130.0" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#16242C">L · Language</text>
+<text x="181.33333333333334" y="150.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Lenguaje: redactar, resumir,</text>
+<text x="181.33333333333334" y="162.555" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">explicar.</text>
+<rect x="342.6666666666667" y="110" width="161.33333333333334" height="87" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<text x="352.6666666666667" y="130.0" font-family="DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#16242C">M · Model</text>
+<text x="352.6666666666667" y="150.0" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">Modelo: un componente, no</text>
+<text x="352.6666666666667" y="162.555" font-family="DejaVu Sans, sans-serif" font-size="9.3" font-weight="400" fill="#16242C">la aplicación completa.</text>
+</svg>

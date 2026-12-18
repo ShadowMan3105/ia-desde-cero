@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="127.0" viewBox="0 0 504 127.0" role="img" aria-labelledby="title desc">
+<title id="title">Leer sin completar lo desconocido</title>
+<desc id="desc">Cuatro etapas de lectura: delimitar, transcribir, marcar dudas y comprobar.</desc>
+<metadata>Una captura no demuestra por sí sola el estado actual de un sistema.</metadata>
+<text x="0" y="13.0" font-family="DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#28666A">Leer sin completar lo desconocido</text>
+<rect x="0.0" y="28" width="116.25" height="96.0" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="0.0" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="9.0" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Delimitar</text>
+<text x="9.0" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Indicar qué zona,</text>
+<text x="9.0" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">filas y campos</text>
+<text x="9.0" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">necesitas.</text>
+<line x1="118.25" y1="76.0" x2="127.25" y2="76.0" stroke="#28666A" stroke-width="1"/>
+<polygon points="127.25,76.0 122.86208719054814,78.39712769302102 122.86208719054814,73.60287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="96.0" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="129.25" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="138.25" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Transcribir</text>
+<text x="138.25" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Conservar</text>
+<text x="138.25" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">identificadores,</text>
+<text x="138.25" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">cantidades y</text>
+<text x="138.25" y="108.7" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">unidades.</text>
+<line x1="247.5" y1="76.0" x2="256.5" y2="76.0" stroke="#28666A" stroke-width="1"/>
+<polygon points="256.5,76.0 252.11208719054812,78.39712769302102 252.11208719054812,73.60287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="96.0" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="258.5" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="267.5" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Marcar dudas</text>
+<text x="267.5" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Usar ilegible o no</text>
+<text x="267.5" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">visible sin adivinar.</text>
+<line x1="376.75" y1="76.0" x2="385.75" y2="76.0" stroke="#28666A" stroke-width="1"/>
+<polygon points="385.75,76.0 381.36208719054815,78.39712769302102 381.36208719054815,73.60287230697898" fill="#28666A" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="96.0" rx="5" fill="#EEF3F4" stroke="#28666A"/>
+<rect x="387.75" y="28" width="116.25" height="26.8" rx="4" fill="#28666A" stroke="#28666A"/>
+<text x="396.75" y="44.0" font-family="DejaVu Sans, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">Comprobar</text>
+<text x="396.75" y="71.8" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">Comparar cada dato</text>
+<text x="396.75" y="84.1" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">con la fuente</text>
+<text x="396.75" y="96.4" font-family="DejaVu Sans, sans-serif" font-size="9.2" font-weight="400" fill="#16242C">disponible.</text>
+</svg>
